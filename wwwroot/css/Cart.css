@@ -1,0 +1,119 @@
+﻿.filter-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 16px;
+    padding: 16px 20px;
+    margin-bottom: 24px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.filter-bar__item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    min-width: 200px;
+    flex: 1 1 200px;
+}
+
+.filter-bar__label {
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: #8a8a8a;
+}
+
+.filter-bar__select, .filter-bar__input {
+    padding: 10px 14px;
+    font-size: 14px;
+    background: #f6f7f9;
+    border: 1px solid #e2e4e8;
+    border-radius: 10px;
+    width: 100%;
+}
+
+.filter-bar__item--search {
+    flex: 2 1 300px;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.product-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    max-width: 900px;
+    margin: 20px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.product-card {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc;
+    padding: 15px;
+    background-color: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+    position: relative;
+}
+
+/* Картинка */
+.product-image {
+    flex: 0 0 120px;
+    height: 120px;
+    border: 3px solid #000;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 20px;
+    overflow: hidden;
+    background: white;
+}
+
+    .product-image img {
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+    }
+
+/* Детали */
+.product-details {
+    flex: 1;
+    font-size: 14px;
+    color: #000;
+    margin-right: 20px;
+}
+
+/* Заголовок */
+.product-header {
+    flex: 1;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* Цена */
+.product-price {
+    flex: 0 0 auto;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: right;
+    min-width: 120px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 14px;
+}
+
+.low-stock {
+    color: red;
+}
